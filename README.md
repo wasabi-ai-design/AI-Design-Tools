@@ -490,6 +490,7 @@ A curated list of popular AI design tools, with links to their official sites.
 | InVideo AI | Script-to-video editor for marketing and social content | [invideo.io](https://invideo.io) |
 | Pictory | Turn scripts and long-form content into short videos | [pictory.ai](https://pictory.ai) |
 | Fliki | Text-to-video with AI voices and stock media | [fliki.ai](https://fliki.ai) |
+| videos.social | Turn blogs, PDFs, and prompts into editable faceless videos | [videos.social](https://videos.social/?utm_source=wasabi-ai-design-ai-design-tools&utm_medium=directory&utm_campaign=listing-wave-d) |
 | Steve.AI | Animated and live-action videos from text prompts | [steve.ai](https://www.steve.ai) |
 | Veed.io | Online video editor with AI captions, cleanup, and avatars | [veed.io](https://www.veed.io) |
 | Adobe Podcast / Premiere AI | AI audio enhancement and editing in Adobe's video tools | [adobe.com/products/premiere](https://www.adobe.com/products/premiere.html) |
