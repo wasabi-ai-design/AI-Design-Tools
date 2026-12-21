@@ -561,6 +561,7 @@ A curated list of popular AI design tools, with links to their official sites.
 | Spline | Browser-based 3D design with AI and interactivity | [spline.design](https://spline.design) |
 | Vizcom | Turn sketches into high-fidelity product renders | [vizcom.com](https://www.vizcom.com) |
 | Meshy | Text- and image-to-3D model generation | [meshy.ai](https://www.meshy.ai) |
+| Seele AI | Generate 3D game props from sketches with a target polygon count and editable materials | [seeles.ai/3d-generator](https://www.seeles.ai/3d-generator) |
 | Luma AI (Genie / NeRF) | Capture and generate 3D assets from images or prompts | [lumalabs.ai](https://lumalabs.ai) |
 | Kaedim | Convert 2D images and concepts into 3D models | [kaedim3d.com](https://www.kaedim3d.com) |
 | CSM | Image-to-3D conversion for games and product design | [csm.ai](https://www.csm.ai) |
