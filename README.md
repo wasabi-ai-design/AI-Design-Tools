@@ -228,6 +228,7 @@ A curated list of popular AI design tools, with links to their official sites.
 | AdCreative.ai | AI ad creatives optimized for performance marketing | [adcreative.ai](https://www.adcreative.ai) |
 | Predis.ai | AI social media content and creative generation | [predis.ai](https://predis.ai) |
 | Ocoya | Social content, scheduling, and AI design in one place | [ocoya.com](https://www.ocoya.com) |
+| Sofia | Prepare photos and AI captions for scheduled social posts | [sofia-post.com](https://www.sofia-post.com/en) |
 | Bannerbear | Auto-generate banners and social images via API | [bannerbear.com](https://www.bannerbear.com) |
 | Placid | Dynamic image and video templates for marketing | [placid.app](https://placid.app) |
 | Creatopy | Ad and social design platform with AI features | [creatopy.com](https://www.creatopy.com) |
