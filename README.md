@@ -478,6 +478,7 @@ A curated list of popular AI design tools, with links to their official sites.
 | Runway | AI video generation and editing for creatives | [runwayml.com](https://runwayml.com) |
 | Pika | Text- and image-to-video generation | [pika.art](https://pika.art) |
 | Kling AI | High-quality AI video generation | [kling.ai](https://kling.ai) |
+| GenPlenty | Animate a still design by describing subject and camera motion | [genplenty.com](https://genplenty.com/) |
 | Luma Dream Machine | Fast cinematic AI video from text or images | [lumalabs.ai](https://lumalabs.ai/dream-machine) |
 | CapCut | Free video editor with strong AI effects and templates | [capcut.com](https://www.capcut.com) |
 | Descript | AI video and podcast editing with overdub and transcription | [descript.com](https://www.descript.com) |
